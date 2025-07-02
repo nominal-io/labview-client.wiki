@@ -14,6 +14,8 @@ The following conditional disable symbols control the debugging functionality:
 | `Nominal_Debug_Trace` | TRUE \| FALSE | Sends debugging data to NI Desktop Execution Trace Toolkit |
 | `Nominal_Disable_Comms` | TRUE \| FALSE | Development flag to disable platform communication |
 
+![image](https://github.com/user-attachments/assets/884bf826-33c3-4632-addb-a7b8205cac9d)
+
 ## Symbol Configuration
 
 ### How to Enable Debugging Symbols
