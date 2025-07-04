@@ -1,0 +1,31 @@
+## Public Asset Functions
+- **Create Asset** (Nominal Client.lvclass:asset.create.vi)
+- **Get Assets (Poly)** (Nominal Client.lvclass:asset.get_poly.vi) *This function accepts a single RID string or an array of RID strings*
+- **Archive Asset** (asset.lvclass:archive.vi)
+- **Unarchive Asset** (asset.lvclass:unarchive.vi)
+- **Add DataScopes to Asset** (asset.lvclass:dataScopes.add.vi)
+- **Remove Type from Asset** (asset.lvclass:type.remove.vi)
+- **Get Asset Properties** (asset.lvclass:property.get.vi) *From the functions palette, this function will drop a property node*
+    - attachments
+    - createdAt
+    - createdBy
+    - datascopes
+    - description
+    - isArchived
+    - isStaged
+    - labels
+    - Links
+    - properties
+    - rid
+    - title
+    - type
+    - updatedAt
+- **Set Asset Properties** (asset.lvclass:property.set.vi) *From the functions palette, this function will drop a property node*
+    - datascopes
+    - description
+    - isStaged
+    - labels
+    - Links
+    - properties
+    - title
+    - type
