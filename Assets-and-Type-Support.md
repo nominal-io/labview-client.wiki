@@ -20,7 +20,7 @@
     - title
     - type
     - updatedAt
-- **Set Asset Properties** (asset.lvclass:property.set.vi) *From the functions palette, this function will drop a property node*
+- **Set Asset Properties** (asset.property.set.vi) *From the functions palette, this function will drop a property node*
     - datascopes
     - description
     - isStaged
@@ -29,6 +29,7 @@
     - properties
     - title
     - type
+> This method is deliberately broken and is therefore not part of the class
 
 ## Public Type Functions
 - **Create Type** (Nominal Client.lvclass:type.create.vi)
@@ -45,9 +46,10 @@
     - propertyConfigs
     - rid
 
-- **Set Type Properties** (type.lvclass:property.set.vi) *From the functions palette, this function will drop a property node*
+- **Set Type Properties** (type.property.set.vi) *From the functions palette, this function will drop a property node*
     - datasourceConfigs
     - description
     - iconName
     - name
     - propertyConfigs
+> This method is deliberately broken and is therefore not part of the class
