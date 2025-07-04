@@ -29,3 +29,25 @@
     - properties
     - title
     - type
+
+## Public Type Functions
+- **Create Type** (Nominal Client.lvclass:type.create.vi)
+- **Get Type** (Nominal Client.lvclass:type.get.vi)
+- **Delete Type** (type.lvclass:delete.vi)
+- **Archive Type** (type.lvclass:archive.vi)
+- **Unarchive Type** (type.lvclass:unarchive.vi)
+- **Get Type Properties** (type.lvclass:property.get.vi) *From the functions palette, this function will drop a property node*
+    - createdAt
+    - datasourceConfigs
+    - description
+    - iconName
+    - name
+    - propertyConfigs
+    - rid
+
+- **Set Type Properties** (type.lvclass:property.set.vi) *From the functions palette, this function will drop a property node*
+    - datasourceConfigs
+    - description
+    - iconName
+    - name
+    - propertyConfigs
