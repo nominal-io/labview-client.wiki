@@ -155,3 +155,5 @@ This feature is designed for high-throughput applications where data collection 
    - Call Destroy Streaming Cluster when finished
    - Ensure all data is transmitted before cleanup
 ```
+
+<img width="889" height="399" alt="image" src="https://github.com/user-attachments/assets/666a1f5a-85d3-44a5-981e-d65249783272" />
